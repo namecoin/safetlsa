@@ -92,7 +92,7 @@ func GenerateTLDExclusionCA(domain string, parentDERBytes []byte, parentPrivateK
 		SerialNumber: serialNumber,
 		Subject: pkix.Name{
 			CommonName:   "." + domain + " TLD Exclusion CA",
-			SerialNumber: "Namecoin TLS Certificate",
+			SerialNumber: "Namecoin X.509 Certificate",
 		},
 		NotBefore: time.Now().Add(-1 * ValidityShortTerm()),
 		NotAfter:  time.Now().Add(43800 * time.Hour),
