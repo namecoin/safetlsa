@@ -99,7 +99,7 @@ func GenerateRootCA(commonNamePrefix string) ([]byte, interface{}, error) {
 		SerialNumber: serialNumber,
 		Subject: pkix.Name{
 			CommonName:   commonNamePrefix + " Root CA",
-			SerialNumber: "Namecoin TLS Certificate",
+			SerialNumber: "Namecoin X.509 Certificate",
 		},
 		NotBefore: time.Now().Add(-1 * ValidityShortTerm()),
 		NotAfter:  time.Now().Add(43800 * time.Hour),

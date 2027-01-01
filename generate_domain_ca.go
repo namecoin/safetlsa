@@ -79,7 +79,7 @@ func GenerateDomainCA(domain string, publicKeyBytes []byte, parentDERBytes []byt
 
 	notAfter := time.Now().Add(1 * ValidityShortTerm())
 
-	subjectSerialNumber := "Namecoin TLS Certificate"
+	subjectSerialNumber := "Namecoin X.509 Certificate"
 	if stapled != nil {
 		stapledNotAfterStr, ok := stapled["notafter"]
 		if ok {
